@@ -1,0 +1,10 @@
+# Ignore Jupyter Notebook checkpoint folders
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+
+# OS files
+Thumbs.db
+.DS_Store
